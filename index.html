@@ -7,10 +7,10 @@
   <title>Sam's Club Rewards Program</title>
   <meta name="description" content="Learn about eligibility requirements and steps for promotional gift card offers.">
    <style>
-    :root { --page-start:#eef6ff; --page-end:#eef6ff; --text:#153a69; --muted:#64748b; --card:#fff; --red:#0067b9; --red-hover:#00549a; --radius:16px; }
+    :root { --page-start:#eef6ff; --text:#153a69; --muted:#64748b; --card:#fff; --red:#0067b9; --red-hover:#00549a; --radius:16px; }
     * {box-sizing:border-box}
     html,body {margin:0;min-height:100%;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)}
-    body {background:linear-gradient(135deg,var(--page-start),var(--page-end));min-height:100vh}
+    body {background:var(--page-start);min-height:100vh}
     .page {width:100%;max-width:420px;margin:0 auto;padding:48px 16px}
     .logo-wrap {display:flex;justify-content:center;margin-bottom:24px}
     .logo {width:100%;max-width:360px;height:80px;object-fit:contain}
@@ -29,12 +29,22 @@
     .faq-item h3 {margin:0 0 8px;font-size:16px}
     .faq-item p {margin:0;color:var(--muted);line-height:1.6}
     footer {text-align:center;color:var(--muted);font-size:14px}
+    @media(max-width:767px) {
+      .page {padding:20px 16px}
+      .logo-wrap {margin-bottom:12px}
+      .logo {height:80px}
+      h1 {margin-bottom:16px}
+      .card {padding:20px;margin-bottom:16px}
+      .card h2 {margin-bottom:16px}
+      .steps li {margin-top:10px}
+      .cta {min-height:64px;margin-bottom:24px}
+    }
     @media(min-width:768px) {.page{padding-top:48px}.logo{height:96px}h1{font-size:30px}.card{padding:32px}}
   </style>
 </head>
 <body>
   <main class="page">
-    <div class="logo-wrap"><img class="logo" src="./logo.svg" alt="Sam's Club Rewards Program"></div>
+    <div class="logo-wrap"><img class="logo" src="./logo.svg" fetchpriority="high" decoding="async" alt="Sam's Club Rewards Program"></div>
     <p class="eyebrow">Complete the Steps below to claim your</p>
     <h1>$500 Sam's Club Gift Card</h1>
     <section class="card">
@@ -46,7 +56,7 @@
         <li><span class="step-number">4.</span><span>Claim your $500 Sam's Club Gift Card</span></li>
       </ol>
     </section>
-    <a class="cta" href="https://samsaver.us/go">START NOW</a>
+    <a class="cta" href="https://linkthem.net/?offer_id=4258&aff_id=58197">START NOW</a>
     <section class="faq">
       <h2 class="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
       <div class="faq-item">
@@ -55,7 +65,7 @@
       </div>
       <div class="faq-item">
         <h3>How many Deals do I need to complete?</h3>
-        <p>To qualify for your Sam's Club gift card, you'll need to complete 2-5 deals to unlock the full $700 gift card value. Make sure you finish all the required deals from start to finish. The more deals you complete, the closer you get to your full reward.</p>
+        <p>To qualify for your Sam's Club gift card, you'll need to complete 2-5 deals to unlock the full $500 gift card value. Make sure you finish all the required deals from start to finish. The more deals you complete, the closer you get to your full reward.</p>
       </div>
       <div class="faq-item">
         <h3>What countries is this available in?</h3>
